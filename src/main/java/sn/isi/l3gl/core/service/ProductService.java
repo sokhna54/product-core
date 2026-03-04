@@ -4,7 +4,7 @@ import org.springframework.stereotype.Service;
 import sn.isi.l3gl.core.entity.Product;
 import sn.isi.l3gl.core.repository.ProductRepository;
 
-//version 0.0.1-SNAPSHOT -createProduct
+//version 0.0.1-SNAPSHOT-create-product-
 @Service
 public class ProductService {
     private final ProductRepository repository;
