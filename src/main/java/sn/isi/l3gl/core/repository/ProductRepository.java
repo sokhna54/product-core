@@ -6,6 +6,5 @@ import sn.isi.l3gl.core.entity.Product;
 
 @Repository
 public interface ProductRepository extends JpaRepository<Product, Long> {
-   long countByQuantityGreaterThan(int quantity);
-
+    long countByQuantityLessThanEqual(int quantity);
 }
