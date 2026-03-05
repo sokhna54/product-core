@@ -26,6 +26,7 @@ public class ProductService {
         product.setQuantity(quantity);
         return repository.save(product);
     }
+    //0.2.0-SNAPSHOT-count-low-stock-products
     public long countLowStockProducts() {
         return repository.countByQuantityLessThanEqual(5);
     }
